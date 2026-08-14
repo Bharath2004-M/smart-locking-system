@@ -1,0 +1,8 @@
+*.bak
+*.tmp
+.vscode/
+.idea/
+.DS_Store
+*.hex
+*.elf
+*.eep
